@@ -1,0 +1,31 @@
+{
+  "hero": {
+    "badge": "Membangun Support System",
+    "title": "Baktikita Global Abadi",
+    "slogan": "\"Sumber Kemakmuran dan Keberhasilan Sejati\"",
+    "image": "/images/Bridge.png"
+  },
+  "company": {
+    "desc": "Selamat datang. Baktikita Global Abadi mempersembahkan PlatformLokal.com, plaftorm digital tepat guna yang dirancang sebagai jembatan bagi sekolah, pelaku usaha, dan masyarakat untuk tumbuh bersama secara mandiri."
+  },
+  "divisions": [
+    {
+      "id": "edutech",
+      "title": "EduTech",
+      "icon": "🎓",
+      "desc": "Solusi all-in-one untuk sekolah: dari PPDB, Keuangan, Konseling, hingga Kewirausahaan Siswa dalam satu platform yang aman dan transparan.",
+      "link": "#", 
+      "action": "Coming Soon",
+      "action1": "Jelajahi Edutech →"
+    },
+    {
+      "id": "dagangtelur",
+      "title": "DagangTelur",
+      "icon": "🥚",
+      "desc": "Memberdayakan ekonomi lokal melalui pasar digital inklusif. Menghubungkan peternak, pedagang, dan pembeli secara langsung. Mengefisienkan rantai distribusi, harga transparan dan menguntungkan semua pihak.",
+      "link": "#",
+      "action": "Coming Soon",
+      "action1": "Jelajahi Pasar Digital →"
+    }
+  ]
+}

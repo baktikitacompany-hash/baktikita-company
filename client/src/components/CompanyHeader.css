@@ -1,0 +1,33 @@
+.bga-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px max(16px, calc((100vw - 1200px) / 2));
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid #e2e9e2;
+  backdrop-filter: blur(12px);
+}
+
+.bga-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.bga-logo {
+  width: 44px;
+  height: 44px;
+  box-shadow: 0 4px 12px rgba(23, 75, 51, 0.15);
+  border-radius: 12px;
+}
+
+.bga-brand-text { text-align: left; }
+.bga-brand-text strong { display: block; font-size: 18px; color: #174b33; }
+.bga-brand-text span { color: #ef922c; }
+.bga-brand-text small { display: block; margin-top: 2px; color: #6b7b70; font-size: 12px; }

@@ -1,0 +1,60 @@
+.bga-card {
+  background: white;
+  border: 1px solid #e2e9e2;
+  border-radius: 20px;
+  padding: 32px;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  text-decoration: none;
+  color: inherit;
+}
+
+.bga-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(30, 67, 42, 0.08);
+  border-color: #d0dfd3;
+}
+
+.bga-card-icon {
+  font-size: 40px;
+  margin-bottom: 20px;
+  width: 70px;
+  height: 70px;
+  background: #f4f8f4;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+}
+
+.bga-card-content h3 {
+  font-size: 22px;
+  margin: 0 0 12px;
+  color: #0f2e22;
+}
+
+.bga-card-content p {
+  color: #5b6e64;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0 0 24px;
+  flex: 1;
+}
+
+.bga-card-action {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.bga-card.edutech { border-top: 4px solid #3b82f6; }
+
+.bga-card.dagangtelur { border-top: 4px solid gold; }
+
+.bga-card.edutech .bga-card-action { color: #3b82f6; }
+
+.bga-card.dagangtelur .bga-card-action { color: rgb(220, 188, 8); }

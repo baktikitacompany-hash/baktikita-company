@@ -1,0 +1,49 @@
+/* 1. Reset Dasar */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: #f8faf9; /* Warna latar belakang dasar */
+  color: #1a2e24; /* Warna teks dasar */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 2. Fondasi Layout (Agar Footer Selalu di Bawah) */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 3. Wadah Utama Aplikasi */
+.app-shell {
+  flex: 1; /* Mengisi sisa ruang layar */
+  display: flex;
+  flex-direction: column;
+}
+
+/* 4. Reset Tautan & Gambar */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* 5. Reset Tombol */
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
